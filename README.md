@@ -2,7 +2,7 @@
 
 Personal portfolio of Abhishek Nimel, a Computer Science and Engineering undergraduate at NIT Rourkela.
 
-**[Visit the live portfolio](https://nimelabhishek06-oss.github.io/Portfolio/)**
+**[Visit the live portfolio](https://abhisheknimel.github.io/Portfolio/)**
 
 ## Features
 
