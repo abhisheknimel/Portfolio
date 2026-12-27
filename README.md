@@ -28,7 +28,7 @@ No installation or build step is required. Keep the `images/`, `fonts/`, `tiles/
 ## Contact
 
 - [Email](mailto:nimel.abhishek06@gmail.com)
-- [GitHub](https://github.com/nimelabhishek06-oss)
+- [GitHub](https://github.com/abhisheknimel)
 - [LinkedIn](https://www.linkedin.com/in/abhishek-nimel-81117536b/)
 - [LeetCode](https://leetcode.com/u/Abhishek_Nimel/)
 - [Instagram](https://www.instagram.com/abhi013.exe/)
